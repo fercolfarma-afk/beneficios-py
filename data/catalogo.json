@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-04T16:57:02+00:00",
+  "generated_at": "2026-12-05T00:54:24+00:00",
   "disclaimer": "Hallazgos no verificados: revisar bases y condiciones antes de crear promociones calculables.",
   "sources": [
     {
       "bank": "Itaú",
       "url": "https://www.itau.com.py/Beneficios",
-      "checked_at": "2026-12-04T16:57:02+00:00",
+      "checked_at": "2026-12-05T00:54:24+00:00",
       "status": "ok",
-      "changed": false,
+      "changed": true,
       "final_url": "https://www.itau.com.py/Beneficios",
-      "hash": "49cb3e016843dcdc33b90b94fed27f6aa5d056223a9f8daec0bd38ad6bf81b21"
+      "hash": "e9730db1a4f0c8f816fffd2182e78935f1a1591ba8b83cfedbb6a891f6f53c07"
     },
     {
       "bank": "Sudameris",
       "url": "https://www.sudameris.com.py/personas/beneficios",
-      "checked_at": "2026-12-04T16:57:02+00:00",
+      "checked_at": "2026-12-05T00:54:24+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.sudameris.com.py/personas/beneficios",
@@ -23,16 +23,15 @@
     {
       "bank": "Familiar",
       "url": "https://www.familiar.com.py/promociones-tarjetas",
-      "checked_at": "2026-12-04T16:57:02+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-05T00:54:24+00:00",
+      "status": "error",
       "changed": false,
-      "final_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "hash": "e7f28187e9079c94c3eaa279a958a2f63b7041cdd9bdb09d4bcc7867b9122544"
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "bank": "Ueno Bank",
       "url": "https://www.ueno.com.py/personas/tarjetas/",
-      "checked_at": "2026-12-04T16:57:02+00:00",
+      "checked_at": "2026-12-05T00:54:24+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.ueno.com.py/personas/tarjetas/",
@@ -41,7 +40,7 @@
     {
       "bank": "Banco GNB",
       "url": "https://www.bancognb.com.py/",
-      "checked_at": "2026-12-04T16:57:02+00:00",
+      "checked_at": "2026-12-05T00:54:24+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.bancognb.com.py/",
@@ -53,21 +52,21 @@
       "bank": "Itaú",
       "summary": "20% de ahorro.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-04T16:57:02+00:00",
+      "detected_at": "2026-12-05T00:54:24+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro y hasta 6 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-04T16:57:02+00:00",
+      "detected_at": "2026-12-05T00:54:24+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "Hasta 50% de descuento podes tener contando cuantos años cumplis!",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-04T16:57:02+00:00",
+      "detected_at": "2026-12-05T00:54:24+00:00",
       "status": "pendiente_revision"
     },
     {
@@ -75,28 +74,28 @@
       "summary": "Hasta 60% de descuento en caja",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
       "detected_at": "2026-12-04T16:57:02+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Familiar",
       "summary": "20% de reintegro en el extracto",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
       "detected_at": "2026-12-04T16:57:02+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Familiar",
       "summary": "20% de reintegro",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
       "detected_at": "2026-12-04T16:57:02+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Familiar",
       "summary": "20% de Reintegro en el extracto",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
       "detected_at": "2026-12-04T16:57:02+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     }
   ]
 }
