@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T13:23:40+00:00",
+  "generated_at": "2026-12-06T21:49:20+00:00",
   "disclaimer": "Hallazgos no verificados: revisar bases y condiciones antes de crear promociones calculables.",
   "sources": [
     {
       "bank": "Itaú",
       "url": "https://www.itau.com.py/Beneficios",
-      "checked_at": "2026-12-06T13:23:40+00:00",
+      "checked_at": "2026-12-06T21:49:20+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.itau.com.py/Beneficios",
@@ -14,7 +14,7 @@
     {
       "bank": "Sudameris",
       "url": "https://www.sudameris.com.py/personas/beneficios",
-      "checked_at": "2026-12-06T13:23:40+00:00",
+      "checked_at": "2026-12-06T21:49:20+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.sudameris.com.py/personas/beneficios",
@@ -23,7 +23,7 @@
     {
       "bank": "Familiar",
       "url": "https://www.familiar.com.py/promociones-tarjetas",
-      "checked_at": "2026-12-06T13:23:40+00:00",
+      "checked_at": "2026-12-06T21:49:20+00:00",
       "status": "error",
       "changed": false,
       "error": "HTTP Error 403: Forbidden"
@@ -31,7 +31,7 @@
     {
       "bank": "Ueno Bank",
       "url": "https://www.ueno.com.py/personas/tarjetas/",
-      "checked_at": "2026-12-06T13:23:40+00:00",
+      "checked_at": "2026-12-06T21:49:20+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.ueno.com.py/personas/tarjetas/",
@@ -40,7 +40,7 @@
     {
       "bank": "Banco GNB",
       "url": "https://www.bancognb.com.py/",
-      "checked_at": "2026-12-06T13:23:40+00:00",
+      "checked_at": "2026-12-06T21:49:20+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.bancognb.com.py/",
@@ -52,28 +52,28 @@
       "bank": "Itaú",
       "summary": "Tenes 10% de ahorro y hasta 6 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-06T13:23:40+00:00",
+      "detected_at": "2026-12-06T21:49:20+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro y hasta 6 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-06T13:23:40+00:00",
+      "detected_at": "2026-12-06T21:49:20+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-06T13:23:40+00:00",
+      "detected_at": "2026-12-06T21:49:20+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "Hasta 50% de descuento podes tener contando cuantos años cumplis!",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-06T13:23:40+00:00",
+      "detected_at": "2026-12-06T21:49:20+00:00",
       "status": "pendiente_revision"
     },
     {
