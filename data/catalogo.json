@@ -1,29 +1,27 @@
 {
-  "generated_at": "2026-12-08T18:14:21+00:00",
+  "generated_at": "2026-12-09T03:44:41+00:00",
   "disclaimer": "Hallazgos no verificados: revisar bases y condiciones antes de crear promociones calculables.",
   "sources": [
     {
       "bank": "Itaú",
       "url": "https://www.itau.com.py/Beneficios",
-      "checked_at": "2026-12-08T18:14:21+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-09T03:44:41+00:00",
+      "status": "error",
       "changed": false,
-      "final_url": "https://www.itau.com.py/Beneficios",
-      "hash": "fd82de2b6f7738bec9558a474645be3771f42b96e73c663d3417537ffc07828a"
+      "error": "<urlopen error timed out>"
     },
     {
       "bank": "Sudameris",
       "url": "https://www.sudameris.com.py/personas/beneficios",
-      "checked_at": "2026-12-08T18:14:21+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-09T03:44:41+00:00",
+      "status": "error",
       "changed": false,
-      "final_url": "https://www.sudameris.com.py/personas/beneficios",
-      "hash": "e0ad966043ae700a16cead719e8f58ead65bca84f9031bf08761279453004cf5"
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "bank": "Familiar",
       "url": "https://www.familiar.com.py/promociones-tarjetas",
-      "checked_at": "2026-12-08T18:14:21+00:00",
+      "checked_at": "2026-12-09T03:44:41+00:00",
       "status": "error",
       "changed": false,
       "error": "HTTP Error 403: Forbidden"
@@ -31,7 +29,7 @@
     {
       "bank": "Ueno Bank",
       "url": "https://www.ueno.com.py/personas/tarjetas/",
-      "checked_at": "2026-12-08T18:14:21+00:00",
+      "checked_at": "2026-12-09T03:44:41+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.ueno.com.py/personas/tarjetas/",
@@ -40,11 +38,10 @@
     {
       "bank": "Banco GNB",
       "url": "https://www.bancognb.com.py/",
-      "checked_at": "2026-12-08T18:14:21+00:00",
-      "status": "ok",
+      "checked_at": "2026-12-09T03:44:41+00:00",
+      "status": "error",
       "changed": false,
-      "final_url": "https://www.bancognb.com.py/",
-      "hash": "631e9db599e87a4b3220aff1e997324f7033037684696ff61d0cb3150394738b"
+      "error": "HTTP Error 504: Gateway Time-out"
     }
   ],
   "candidates": [
@@ -53,28 +50,28 @@
       "summary": "Tenes 20% de ahorro + 5% pagando con PERSONAL BANK y hasta 12 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
       "detected_at": "2026-12-08T18:14:21+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro y hasta 6 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
       "detected_at": "2026-12-08T18:14:21+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro.",
       "source_url": "https://www.itau.com.py/Beneficios",
       "detected_at": "2026-12-08T18:14:21+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Itaú",
       "summary": "Hasta 50% de descuento podes tener contando cuantos años cumplis!",
       "source_url": "https://www.itau.com.py/Beneficios",
       "detected_at": "2026-12-08T18:14:21+00:00",
-      "status": "pendiente_revision"
+      "status": "fuente_no_disponible"
     },
     {
       "bank": "Familiar",
