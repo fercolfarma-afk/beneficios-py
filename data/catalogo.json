@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T23:31:39+00:00",
+  "generated_at": "2026-12-30T06:12:09+00:00",
   "disclaimer": "Hallazgos no verificados: revisar bases y condiciones antes de crear promociones calculables.",
   "sources": [
     {
       "bank": "Itaú",
       "url": "https://www.itau.com.py/Beneficios",
-      "checked_at": "2026-12-29T23:31:39+00:00",
+      "checked_at": "2026-12-30T06:12:09+00:00",
       "status": "ok",
       "changed": true,
       "final_url": "https://www.itau.com.py/Beneficios",
-      "hash": "d08609ebd180121b84cfc6949e93cbb45ce39b0f764b9961c466e35143e179b1"
+      "hash": "a32d6b3a7a5f8afd726e60257466edbf8a5f9928cf0e2eadf8933f665abcd922"
     },
     {
       "bank": "Sudameris",
       "url": "https://www.sudameris.com.py/personas/beneficios",
-      "checked_at": "2026-12-29T23:31:39+00:00",
+      "checked_at": "2026-12-30T06:12:09+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.sudameris.com.py/personas/beneficios",
@@ -23,16 +23,16 @@
     {
       "bank": "Familiar",
       "url": "https://www.familiar.com.py/promociones-tarjetas",
-      "checked_at": "2026-12-29T23:31:39+00:00",
+      "checked_at": "2026-12-30T06:12:09+00:00",
       "status": "ok",
       "changed": true,
       "final_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "hash": "9a3bedbd801d27c436abc6e8d1476c3c6479772278655e0d48eea131d1eb6784"
+      "hash": "8054ce6427c0a51826031d5dcffc7a1cb609791ccb3391a4de07771e2059ae18"
     },
     {
       "bank": "Ueno Bank",
       "url": "https://www.ueno.com.py/personas/tarjetas/",
-      "checked_at": "2026-12-29T23:31:39+00:00",
+      "checked_at": "2026-12-30T06:12:09+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.ueno.com.py/personas/tarjetas/",
@@ -41,7 +41,7 @@
     {
       "bank": "Banco GNB",
       "url": "https://www.bancognb.com.py/",
-      "checked_at": "2026-12-29T23:31:39+00:00",
+      "checked_at": "2026-12-30T06:12:09+00:00",
       "status": "ok",
       "changed": false,
       "final_url": "https://www.bancognb.com.py/",
@@ -53,49 +53,42 @@
       "bank": "Itaú",
       "summary": "20% de ahorro y hasta 6 cuotas sin intereses.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-29T23:31:39+00:00",
+      "detected_at": "2026-12-30T06:12:09+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "20% de ahorro.",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-29T23:31:39+00:00",
+      "detected_at": "2026-12-30T06:12:09+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Itaú",
       "summary": "Hasta 50% de descuento podes tener contando cuantos años cumplis!",
       "source_url": "https://www.itau.com.py/Beneficios",
-      "detected_at": "2026-12-29T23:31:39+00:00",
-      "status": "pendiente_revision"
-    },
-    {
-      "bank": "Familiar",
-      "summary": "25% de reintegro en el extracto con tarjetas Platinum",
-      "source_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "detected_at": "2026-12-29T23:31:39+00:00",
-      "status": "pendiente_revision"
-    },
-    {
-      "bank": "Familiar",
-      "summary": "20% de reintegro en el extracto con tarjetas Oro y Clásicas",
-      "source_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "detected_at": "2026-12-29T23:31:39+00:00",
+      "detected_at": "2026-12-30T06:12:09+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Familiar",
       "summary": "20% de reintegro en el extracto",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "detected_at": "2026-12-29T23:31:39+00:00",
+      "detected_at": "2026-12-30T06:12:09+00:00",
       "status": "pendiente_revision"
     },
     {
       "bank": "Familiar",
       "summary": "20% de reintegro",
       "source_url": "https://www.familiar.com.py/promociones-tarjetas",
-      "detected_at": "2026-12-29T23:31:39+00:00",
+      "detected_at": "2026-12-30T06:12:09+00:00",
+      "status": "pendiente_revision"
+    },
+    {
+      "bank": "Familiar",
+      "summary": "20% de Reintegro en el extracto",
+      "source_url": "https://www.familiar.com.py/promociones-tarjetas",
+      "detected_at": "2026-12-30T06:12:09+00:00",
       "status": "pendiente_revision"
     }
   ]
